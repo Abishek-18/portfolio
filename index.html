@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Abishek | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <h1 class="logo">Abishek</h1>
+    <nav>
+      <a href="#hero">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#social">Social</a>
+      <a href="#achivment">Achivment</a>
+      <a href="Contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <img src="assets/profile.jpg" alt="Abishek" class="profile-pic">
+    <h2>Hi, I'm Abishek</h2>
+    <p>Web Developer | Passionate About Web Apps and DSA</p>
+    <a href="#projects" class="btn">View My Work</a>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+  <h2>About Me</h2>
+  <div class="about-container">
+    <img src="assets/profile1.jpg" alt="Abishek" class="about-pic">
+    <p>
+      Hi! I'm <b>Abishek Pramanik</b>, a passionate full-stack web developer.
+      I specialize in <b>mongodb, Express, Node.js</b> and front-end (HTML, CSS, JS).
+      I love building responsive, interactive websites that solve real-world problems.
+      and also intersted solving to DSA with JAVA.
+    </p>
+  </div>
+</section>
+
+  <section id="projects">
+  <h2>My Projects</h2>
+  <div class="projects">
+    <div class="project">
+      <img src="assets/profile5.jpg" alt="Portfolio Project">
+      <h3>🌐 Portfolio Website</h3>
+      <p>A personal portfolio built with MERN stack.</p>
+      <a href="#">🔗 View Project</a>
+    </div>
+    <div class="project">
+      <img src="assets/profile3.jpg" alt="Gym Management System">
+      <h3>💪 Gym Booking</h3>
+      <p>Gym-center built in HTML, CSS, JS, PHP, MySQL.</p>
+      <a href="#">🔗 View Project</a>
+    </div>
+    <div class="project">
+      <img src="assets/profile4.jpg" alt="Task Manager">
+      <h3>Wanderlust</h3>
+      <p>Its display some interesting place and spot and hotel..like a Trveling Website</p>
+      <a href="#">🔗 View Project</a>
+    </div>
+     
+  </div>
+</section>
+
+  <!-- Education Section -->
+<section id="education">
+  <h2>My Education</h2>
+  <div class="education-container">
+    <div class="edu-card">
+      <h3>10th Grade</h3>
+      <p>68%</p>
+    </div>
+    <div class="edu-card">
+      <h3>12th Grade</h3>
+      <p>78.00%</p>
+    </div>
+    <div class="edu-card">
+      <h3>Graduation</h3>
+      <p>BCA with 8.3 CGPA</p>
+      </div>
+  <div class="edu-card">
+      <h3>POST Graduation</h3>
+      <p>MCA with 7.9 SGPA</p>
+      </div>
+  <!-- <p class="total-marks">Total Marks (10th + 12th): <span id="totalMarks"></span></p> -->
+</section>
+
+
+  <!-- Social Media -->
+  <section id="social">
+    <h2>Connect with Me</h2>
+    <div class="social-links">
+       <a href="https://www.facebook.com/share/1BJ7enkBwJ/" target="_blank">Facebook</a>
+      <a href="https://www.instagram.com/myself_abishek18?igsh=NWRraW1ra3lmZm8y" target="_blank">Instagram</a>
+      <a href="https://www.linkedin.com/in/abishek-pramanik-4b5513296?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">LinkedIn</a>
+      <a href="https://x.com/PramanikAb52173?t=KN-5z_T4PYHZYYNvA3js4Q&s=09 target=">Twitter</a>
+    </div>
+  </section>
+<section id="achivment">
+  <h2>My Achievements</h2>
+  <div class="achivment-container">
+    <div class="achiv-card">
+      <img src="assets/profile8.jpg" alt="Award Icon" class="achiv-pic">
+      <p>I also joined the hackthon on 2025 in Heritage Institute of Technology</p>
+    </div>
+    <div class="achiv-card">
+      <img src="assets/profile6.jpg" alt="Certificate Icon" class="achiv-pic">
+      <h3> Certification</h3>
+      <p>Completed Full Stack Web Development Certification</p>
+    </div>
+    <div class="achiv-card">
+      <img src="assets/profile7.jpg" alt="Open Source Icon" class="achiv-pic">
+      <h3>💡 Open Source Contribution</h3>
+      <p>1-day Space Exploration Workshop In Midnapor City College</p>
+    </div>
+     <div class="achiv-card">
+      <img src="" alt="Certificate Icon" class="achiv-pic">
+      <!-- <h3> Certification</h3> -->
+      <p>I gave JECA exam on 2024 and my rank was GMR-426</p>
+    </div>
+  </div>
+</section>
+
+
+ <!-- Contact Section -->
+<section id="contact">
+  <h2>Have any quetions ?</h2>
+  <div class="contact-container">
+    
+    <!-- Left Side - Image -->
+    <div class="contact-image">
+      <img src="assets/profile2.jpg" alt="Contact Me">
+    </div>
+
+    <!-- Right Side - Form -->
+<div class="contact-form">
+  <p>Feel free to reach out for collaborations, projects, or just a friendly chat.</p>
+
+  <!-- ✅ Formspree-enabled form -->
+  <form id="contactForm" action="https://formspree.io/f/mandqyov" method="POST">
+  <label>Name:</label>
+  <input type="text" name="name" required>
+
+  <label>Email:</label>
+  <input type="email" name="_replyto" required>
+
+  <label>Message:</label>
+  <textarea name="message" required></textarea>
+
+  <button type="submit">Send</button>
+</form>
+
+</div>
+
+  </div>
+</section>
+
+
+
+  <footer>
+  <div class="footer-content">
+    <p>© 2025 Abishek Pramanik | Built with HTML, CSS & JS</p>
+    <div class="footer-social">
+      <a href="https://www.facebook.com/" target="_blank">Facebook</a>
+      <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+      <a href="https://www.linkedin.com/" target="_blank">LinkedIn</a>
+      <a href="https://twitter.com/" target="_blank">Twitter</a>
+    </div>
+  </div>
+</footer>
+
